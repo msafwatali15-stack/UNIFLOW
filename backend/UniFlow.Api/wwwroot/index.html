@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniFlow | Sphinx University</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">✦</div>
+
+                <div>
+                    <h2>UniFlow</h2>
+                    <span>Sphinx University</span>
+                </div>
+            </div>
+
+            <p class="menu-label">STUDENT SPACE</p>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active" data-page="dashboard">
+                    <span>⌂</span> Dashboard
+                </a>
+
+                <a href="#" class="nav-link" data-page="courses">
+                    <span>▤</span> My Courses
+                </a>
+
+                <a href="#" class="nav-link" data-page="files">
+                    <span>▧</span> Course Files
+                </a>
+
+                <a href="#" class="nav-link" data-page="upload">
+                    <span>⇧</span> Upload Files
+                </a>
+
+                <a href="#" class="nav-link" data-page="schedule">
+                    <span>▦</span> My Schedule
+                </a>
+
+                <a href="#" class="nav-link" data-page="tasks">
+                    <span>☑️</span> Tasks
+                </a>
+
+                <a href="#" class="nav-link" data-page="assistant">
+                    <span>🤖</span> AI Assistant
+                </a>
+
+                <a href="#" class="nav-link" data-page="notifications">
+                    <span>♧</span> Notifications
+                </a>
+
+                <a href="#" class="nav-link" data-page="profile">
+                    <span>♙</span> My Profile
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="university-icon">♜</div>
+                <h4>Sphinx University</h4>
+                <p>Knowledge Builds Your Future</p>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input id="global-search" type="text"
+                        placeholder="Search courses and files...">
+                </div>
+
+                <div class="user-area">
+
+                    <button class="notification-button"
+                        data-page="notifications">♧</button>
+
+                    <div class="avatar">OM</div>
+
+                    <div class="user-info">
+                        <h4>Omar Mohamed</h4>
+                        <p>Third Year Student</p>
+                    </div>
+
+                    <select id="specialization">
+                        <option value="AI">AI</option>
+                        <option value="Cyber Security">Cyber Security</option>
+                    </select>
+
+                </div>
+
+            </header>
+
+            <!-- DYNAMIC PAGE CONTENT -->
+            <div class="content" id="page-content"></div>
+
+            <footer class="footer">
+                <p>© 2026 UniFlow · Sphinx University</p>
+                <p>Built for students, by students.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- UPLOAD MODAL -->
+    <div class="modal hidden" id="upload-modal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="close-modal">&times;</button>
+
+            <h2>Upload Course File</h2>
+
+            <p class="modal-description">
+                Choose a course and select your study material (max 50 MB).
+            </p>
+
+            <form id="upload-form">
+
+                <label for="upload-course">Course</label>
+
+                <select id="upload-course" required></select>
+
+                <label for="upload-category">File Category</label>
+
+                <select id="upload-category" required>
+                    <option value="Lectures">Lectures</option>
+                    <option value="Sections">Sections</option>
+                    <option value="Sheets">Sheets</option>
+                    <option value="Exams">Exams</option>
+                    <option value="Summaries">Summaries</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="file-input">Choose File</label>
+
+                <input id="file-input" type="file" required>
+
+                <button type="submit" class="primary-button">
+                    Add File
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="./auth.js" defer></script>
+    <script src="./script.js" defer></script>
+    <script src="./ai.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+**/.vs/
+**/publish/
+
+*.db*
+*.sqlite*
+
+**/CourseUploads/
+**/CourseUploads_bak/
+
+**/appsettings*.json
+.env
+.env.*
+
+*.log
